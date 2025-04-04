@@ -10,7 +10,7 @@ Avatar,
 Breadcrumb,
 Label,
 Switch,
-Input,
+Aspect Ratio,
 
 **ahmed**
 Badge,
