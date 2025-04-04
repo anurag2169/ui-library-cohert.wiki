@@ -12,7 +12,7 @@ Label,
 Switch,
 Aspect Ratio,
 
-**ahmed**
+**Saim Ahmed**
 Badge,
 input,
 Card,
