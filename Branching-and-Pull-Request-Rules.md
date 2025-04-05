@@ -1,8 +1,9 @@
 ## Initial Setup
 1. `git clone git@github.com:anurag2169/ui-library-cohert.git`
-2. `git fetch`
-3. `git checkout -b develop origin/develop`
-4. `git pull origin develop`
+2. `cd ui-library-cohert`
+3. `git fetch`
+4. `git checkout -b develop origin/develop`
+5. `git pull origin develop`
 
 ## Feature Branch 
 1. `git checkout -b feat-1-swa origin/develop`
